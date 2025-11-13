@@ -1,17 +1,11 @@
 @font-face {
-  font-family: 'fontello';
-  src: url('../font/fontello.eot?9747784');
-  src: url('../font/fontello.eot?9747784#iefix') format('embedded-opentype'),
-       url('../font/fontello.woff2?9747784') format('woff2'),
-       url('../font/fontello.woff?9747784') format('woff'),
-       url('../font/fontello.ttf?9747784') format('truetype'),
-       url('../font/fontello.svg?9747784#fontello') format('svg');
+  font-family: 'Public Sans', sans-serif !important;
   font-weight: normal;
   font-style: normal;
 }
 
 .mw-wrap [class^="icon-"]:before, .mw-wrap [class*=" icon-"]:before {
-    font-family: "fontello";
+    font-family: 'Public Sans', sans-serif !important;
     font-style: normal;
     font-weight: normal;
     speak: none;
@@ -51,9 +45,9 @@
 .mw-wrap .icon-arrows-cw:before { content: '\e803'; } /* '' */
 
 .mw-wrap {
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    /* font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     display: block;
-    overflow: hidden;
+    overflow: hidden; */
 }
 
 .tabular td .mw-wrap{
@@ -61,7 +55,7 @@
 }
 
 .mw-wrap .form-control, .mw-wrap .mapboxgl-ctrl-geocoder--input{
-    border: 1px solid #ccc;
+    /* border: 1px solid #ccc;
     font-family: inherit;
     margin: 0;
     box-sizing: border-box;
@@ -78,7 +72,7 @@
     box-shadow: inset 0 1px 1px rgba(0,0,0,.075);
     -webkit-transition: border-color ease-in-out .15s,-webkit-box-shadow ease-in-out .15s;
     -o-transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
-    transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+    transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s; */
 }
 
 @media screen and (min-width: 640px) {
@@ -103,15 +97,15 @@
 }
 
 .mw-wrap .form-control:focus {
-    border-color: #66afe9;
+    /* border-color: #66afe9;
     outline: 0;
     -webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,.075),0 0 8px rgba(102,175,233,.6);
-    box-shadow: inset 0 1px 1px rgba(0,0,0,.075),0 0 8px rgba(102,175,233,.6);
+    box-shadow: inset 0 1px 1px rgba(0,0,0,.075),0 0 8px rgba(102,175,233,.6); */
 }
 
 
 .mw-wrap *{
-    border-radius: 0 !important;
+    /* border-radius: 0 !important; */
 }
 
 .mw-header {
@@ -139,12 +133,12 @@
 }
 
 .mw-coordinates-overlay label {
-    float: none;
+    /* float: none;
     width: 155px;
     height: 60px;
     padding-top: 10px;
     font-weight: bold;
-    color: #36454F;
+    color: #36454F; */
 }
 
 
