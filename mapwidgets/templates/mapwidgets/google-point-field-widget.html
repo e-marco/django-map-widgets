@@ -7,7 +7,7 @@
             {% block header %}
 			
                 <div class="mw-coordinates-wrap">
-                    <a  class="btn btn-primary mw-btn-coordinates">{% trans "Edit Coordinates" %} <i class="icon-down-dir" ></i></a>
+                    <a  class="btn btn-primary dropdown-toggle mw-btn-coordinates">{% trans "Edit Coordinates" %}</a>
                     <div class="mw-coordinates-overlay hide">
                         <label for="{{ name }}-mw-overlay-latitude" class="form-label d-block">
                             {% trans "Latitude:" %}
@@ -24,7 +24,15 @@
 
           <!--<a class="btn btn-info mw-btn-my-location" >{% trans "Use My Location" %}</a>-->
 		  
-                <a class="btn btn-secondary ms-3 mw-btn-add-marker" ><i class="icon-location"></i> <span class="point-text">{% trans "Choose point on map" %}</span></a>
+                <a class="btn btn-secondary ms-3 mw-btn-add-marker" ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 413.099 413.099" width="16" height="16" fill="currentColor" aria-hidden="true">
+<g>
+	<g>
+		<path d="M206.549,0L206.549,0c-82.6,0-149.3,66.7-149.3,149.3c0,28.8,9.2,56.3,22,78.899l97.3,168.399c6.1,11,18.4,16.5,30,16.5
+			c11.601,0,23.3-5.5,30-16.5l97.3-168.299c12.9-22.601,22-49.601,22-78.901C355.849,66.8,289.149,0,206.549,0z M206.549,193.4
+			c-30,0-54.5-24.5-54.5-54.5s24.5-54.5,54.5-54.5s54.5,24.5,54.5,54.5C261.049,169,236.549,193.4,206.549,193.4z"></path>
+	</g>
+</g>
+</svg> <span class="point-text">{% trans "Choose point on map" %}</span></a>
                 <div class="mw-adress-input-wrap float-end">
                     <input type="text" class="form-control" id="{{ name }}-mw-google-address-input" role="presentation" autocomplete="off" placeholder="{% trans 'Find a Location by Address' %}" />
                 </div>
@@ -50,7 +58,15 @@
       <div class="col-auto">
         <div class="mw-footer d-flex align-items-center">
             <span class="mw-help-text help-text me-2"></span>
-            <a class="btn mw-btn-delete ms-auto {{ serialized|yesno:"btn-danger, btn-danger disabled" }}" ><i class="icon-trash-empty"></i></a>
+            <a class="btn mw-btn-delete ms-auto {{ serialized|yesno:"btn-danger, btn-danger disabled" }}" ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84.257981 87.841667" width="16" height="16" fill="currentColor" aria-hidden="true">
+    <g transform="translate(15.252702 -15.955456)">
+    <g transform="matrix(0.26458333 0 0 0.26458333 -40.857044 -7.8570438)">
+      <path d="M 393.82,153.68 H 322.46 V 111 A 21,21 0 0 0 301.51,90 h -91 a 21,21 0 0 0 -21,21 v 42.73 h -71.33 a 20.95,20.95 0 1 0 0,41.89 h 11.14 V 374.65 A 47.4,47.4 0 0 0 176.67,422 h 158.66 a 47.4,47.4 0 0 0 47.35,-47.35 V 195.57 h 11.14 a 20.95,20.95 0 1 0 0,-41.89 z M 231.43,131.89 h 49.14 v 21.79 h -49.14 z m 109.36,242.76 a 5.47,5.47 0 0 1 -5.46,5.46 H 176.67 a 5.47,5.47 0 0 1 -5.46,-5.46 V 195.57 h 169.58 z"></path>
+      <path d="m 220.59,358.24 a 20.94,20.94 0 0 0 20.94,-20.95 V 235.11 a 20.95,20.95 0 1 0 -41.89,0 v 102.18 a 21,21 0 0 0 20.95,20.95 z"></path>
+      <path d="m 291.41,358.24 a 21,21 0 0 0 20.95,-20.95 V 235.11 a 20.95,20.95 0 1 0 -41.89,0 v 102.18 a 20.94,20.94 0 0 0 20.94,20.95 z"></path>
+    </g>
+  </g>
+  </svg></a>
         </div>
 		</div>
 	</div>
